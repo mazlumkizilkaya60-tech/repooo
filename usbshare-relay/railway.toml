@@ -1,0 +1,10 @@
+# railway.toml - Railway deployment config
+[ports]
+  "8443" = "8443"
+  "57341" = "57341"
+
+[deploy]
+  healthcheckPath = "/"
+  healthcheckTimeout = 30
+  restartPolicyType = "on_failure"
+  restartPolicyMaxRetries = 10
